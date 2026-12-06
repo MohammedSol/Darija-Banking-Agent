@@ -1,21 +1,25 @@
-cache/
-*.jsonl
+__pycache__/
+.pytest_cache/
+
+# Confidential datasets
+/data/
+
+# Environment and secrets
 .env
 .env.*
 !.env.example
-.venv/
-.streamlit/secrets.toml
-__pycache__/
-!data/*.jsonl
+
+# Logs and results
 actions_log.jsonl
 results/
 artifacts/
-*.safetensors
-*.pt
-*.pth
 predictions.jsonl
 *.metrics.jsonl
 *.jsonl.tmp
+
+# Model weights and checkpoints
+*.safetensors
+*.pt
+*.pth
 *.checkpoint.json
 *.checkpoint.json.tmp
-.pytest_cache/
